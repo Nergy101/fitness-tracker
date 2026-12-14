@@ -26,3 +26,5 @@ backend/backup_config.json
 # Self-host setup (local copies of compose + settings)
 self-host/
 graphify*/
+# agent session logs
+.ori/
